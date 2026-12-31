@@ -4,111 +4,95 @@
   <meta charset="UTF-8">
   <title>Datenschutzerklärung – Dr. Thomas K. Gugler</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%231b365d%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2244%22%20font-family%3D%22Georgia%2C%27Times%20New%20Roman%27%2Cserif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ETG%3C/text%3E%3C/svg%3E">
   <style>
+    :root { --bg: #ffffff; --bg-alt: #f4f6f8; --accent: #1b365d; --text: #1f2328; --text-soft: #545d68; --border: #d5dae0; }
+    * { box-sizing: border-box; }
+    html { font-size: 112.5%; }
     body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       margin: 0;
-      padding: 2rem;
-      max-width: 900px;
-      line-height: 1.6;
-      color: #222;
-      margin-left: auto;
-      margin-right: auto;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.6;
     }
-    h1 {
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 0.3rem;
-    }
-    h2 {
-      margin-top: 2rem;
-      border-bottom: 1px solid #eee;
-      padding-bottom: 0.2rem;
-    }
-    a {
-      color: #0066cc;
-    }
+    h1, h2, .brand { font-family: Georgia, "Times New Roman", serif; color: var(--accent); line-height: 1.25; }
+    h1 { font-size: 1.9rem; margin: 2.5rem 0 1.2rem; }
+    h2 { font-size: 1.15rem; margin: 1.9rem 0 0.4rem; }
+    p, ul { margin: 0 0 0.8rem; }
+    a { color: var(--accent); text-underline-offset: 0.15em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    header { border-top: 4px solid var(--accent); border-bottom: 1px solid var(--border); }
+    .inner { max-width: 1080px; margin: 0 auto; padding: 0.75rem 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.35rem 1.5rem; }
+    .brand { font-weight: 700; text-decoration: none; }
+    .back { font-size: 0.88rem; }
+    main { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem 3rem; }
+    main > * { max-width: 44rem; }
+    footer { border-top: 1px solid var(--border); background: var(--bg-alt); padding: 1.2rem 1.5rem; text-align: center; font-size: 0.85rem; color: var(--text-soft); }
+    footer p { margin: 0; }
+    @media (max-width: 600px) { .inner, main { padding-inline: 1rem; } }
   </style>
 </head>
 <body>
+  <header>
+    <div class="inner">
+      <a class="brand" href="index.html">Dr. Thomas K. Gugler</a>
+      <a class="back" href="index.html">Zurück zur Startseite</a>
+    </div>
+  </header>
 
-<h1>Datenschutzerklärung</h1>
+  <main>
+    <h1>Datenschutzerklärung</h1>
+    <p>Diese Datenschutzerklärung informiert über die Art, den Umfang und den Zweck der Verarbeitung personenbezogener Daten auf dieser Webseite.</p>
 
-<p>
-Diese Datenschutzerklärung informiert über die Art, den Umfang und den Zweck der Verarbeitung personenbezogener Daten auf dieser Webseite.
-</p>
+    <h2>1. Verantwortlicher</h2>
+    <p>Dr. Thomas K. Gugler<br>Overbergstraße 24<br>48145 Münster<br>E-Mail: <a href="mailto:thomas.gugler@gmail.com">thomas.gugler@gmail.com</a></p>
 
-<h2>1. Verantwortlicher</h2>
-<p>
-Dr. Thomas K. Gugler<br>
-Overbergstraße 24<br>
-48145 Münster<br>
-E-Mail: <a href="mailto:thomas.gugler@gmail.com">thomas.gugler@gmail.com</a>
-</p>
+    <h2>2. Zugriffsdaten / Server-Logfiles</h2>
+    <p>Beim Besuch dieser Webseite werden durch den Hosting-Anbieter GitHub (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA) automatisch Daten erhoben:</p>
+    <ul>
+      <li>IP-Adresse des zugreifenden Geräts</li>
+      <li>Datum und Uhrzeit des Abrufs</li>
+      <li>Besuchte Seiten / Dateien</li>
+      <li>Browsertyp und Version</li>
+      <li>Betriebssystem</li>
+      <li>Referrer-URL</li>
+      <li>Übertragene Datenmenge</li>
+    </ul>
+    <p>Diese Daten dienen ausschließlich der technischen Bereitstellung und Sicherheit der Webseite. Eine personenbezogene Auswertung findet nicht statt.</p>
+    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO.</p>
+    <p>Weitere Informationen finden sich in der GitHub-Datenschutzerklärung:<br><a href="https://docs.github.com/en/github/site-policy/github-privacy-statement" target="_blank" rel="noopener">https://docs.github.com/en/github/site-policy/github-privacy-statement</a></p>
 
-<h2>2. Zugriffsdaten / Server-Logfiles</h2>
-<p>
-Beim Besuch dieser Webseite werden durch den Hosting-Anbieter GitHub (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA) automatisch Daten erhoben:
-</p>
+    <h2>3. Keine aktive Datenverarbeitung durch diese Website</h2>
+    <p>Diese Webseite:</p>
+    <ul>
+      <li>setzt keine Cookies,</li>
+      <li>verwendet keine Tracking- oder Analyse-Tools,</li>
+      <li>bietet keine Formulare,</li>
+      <li>bindet keine Social-Media-Plugins ein.</li>
+    </ul>
 
-<ul>
-  <li>IP-Adresse des zugreifenden Geräts</li>
-  <li>Datum und Uhrzeit des Abrufs</li>
-  <li>Besuchte Seiten / Dateien</li>
-  <li>Browsertyp und Version</li>
-  <li>Betriebssystem</li>
-  <li>Referrer-URL</li>
-  <li>Übertragene Datenmenge</li>
-</ul>
+    <h2>4. Kontaktaufnahme per E-Mail</h2>
+    <p>Wenn Sie mich per E-Mail kontaktieren, werden die von Ihnen übermittelten Daten ausschließlich zur Bearbeitung der Anfrage verwendet.</p>
+    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO.</p>
 
-<p>
-Diese Daten dienen ausschließlich der technischen Bereitstellung und Sicherheit der Webseite. Eine personenbezogene Auswertung findet nicht statt.
-</p>
+    <h2>5. Ihre Rechte</h2>
+    <p>Sie haben folgende Rechte:</p>
+    <ul>
+      <li>Auskunft (Art. 15 DSGVO)</li>
+      <li>Berichtigung (Art. 16 DSGVO)</li>
+      <li>Löschung (Art. 17 DSGVO)</li>
+      <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+      <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
+      <li>Widerspruch (Art. 21 DSGVO)</li>
+      <li>Beschwerde bei der zuständigen Aufsichtsbehörde (Art. 77 DSGVO)</li>
+    </ul>
 
-<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO.</p>
+    <h2>6. Aufsichtsbehörde</h2>
+    <p>Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen<br>Kavalleriestraße 2–4<br>40213 Düsseldorf<br><a href="https://www.ldi.nrw.de/" target="_blank" rel="noopener">https://www.ldi.nrw.de/</a></p>
+  </main>
 
-<p>
-Weitere Informationen finden sich in der GitHub-Datenschutzerklärung:<br>
-<a href="https://docs.github.com/en/github/site-policy/github-privacy-statement" target="_blank">https://docs.github.com/en/github/site-policy/github-privacy-statement</a>
-</p>
-
-<h2>3. Keine aktive Datenverarbeitung durch diese Website</h2>
-<p>Diese Webseite:</p>
-<ul>
-  <li>setzt keine Cookies,</li>
-  <li>verwendet keine Tracking- oder Analyse-Tools,</li>
-  <li>bietet keine Formulare,</li>
-  <li>bindet keine Social-Media-Plugins ein.</li>
-</ul>
-
-<h2>4. Kontaktaufnahme per E-Mail</h2>
-<p>
-Wenn Sie mich per E-Mail kontaktieren, werden die von Ihnen übermittelten Daten ausschließlich zur Bearbeitung der Anfrage verwendet.
-</p>
-
-<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO.</p>
-
-<h2>5. Ihre Rechte</h2>
-<p>Sie haben folgende Rechte:</p>
-
-<ul>
-  <li>Auskunft (Art. 15 DSGVO)</li>
-  <li>Berichtigung (Art. 16 DSGVO)</li>
-  <li>Löschung (Art. 17 DSGVO)</li>
-  <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
-  <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
-  <li>Widerspruch (Art. 21 DSGVO)</li>
-  <li>Beschwerde bei der zuständigen Aufsichtsbehörde (Art. 77 DSGVO)</li>
-</ul>
-
-<h2>6. Aufsichtsbehörde</h2>
-<p>
-Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen<br>
-Kavalleriestraße 2–4<br>
-40213 Düsseldorf<br>
-<a href="https://www.ldi.nrw.de/" target="_blank">https://www.ldi.nrw.de/</a>
-</p>
-
-<p><a href="index.html">Zurück zur Startseite</a></p>
-
+  <footer>
+    <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
+  </footer>
 </body>
 </html>
